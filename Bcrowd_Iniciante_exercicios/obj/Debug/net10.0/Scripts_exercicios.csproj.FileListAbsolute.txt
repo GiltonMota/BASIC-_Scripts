@@ -13,3 +13,5 @@ F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scrip
 F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scripts\Bcrowd_Iniciante_exercicios\obj\Debug\net10.0\Scripts_exercicios.pdb
 F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scripts\Bcrowd_Iniciante_exercicios\obj\Debug\net10.0\Scripts_exercicios.genruntimeconfig.cache
 F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scripts\Bcrowd_Iniciante_exercicios\obj\Debug\net10.0\ref\Scripts_exercicios.dll
+F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scripts\Bcrowd_Iniciante_exercicios\bin\Debug\net10.0\Scripts_exercicios.runtimeconfig.dev.json
+F:\Users\timot\Documents\HANNIBAL ARQUIVOS\ESTUDOS\PROGRAMAÇÃO\C#\BASIC#_Scripts\Bcrowd_Iniciante_exercicios\obj\Debug\net10.0\Scripts_.8EFA1BF5.Up2Date

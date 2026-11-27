@@ -408,7 +408,7 @@ static void Main(){
 
 // TESTE DE SELEÇÃO
 
-string valores = Console.ReadLine() ?? string.Empty;
+/*string valores = Console.ReadLine() ?? string.Empty;
 int[] valor = Array.ConvertAll(
     valores.Split(new char[] { ' ' }, StringSplitOptions.RemoveEmptyEntries),
     int.Parse);
@@ -420,9 +420,70 @@ else
 {
     Console.WriteLine("Valores nao aceitos");
 }
+*/
+
+ // LANCHE
+
+/*string[] cardapio = Console.ReadLine()?.Split(' ', StringSplitOptions.RemoveEmptyEntries) ?? Array.Empty<string>();
+int codigo = int.Parse(cardapio[0]);
+int quantidade = int.Parse(cardapio[1]);
+double valor = 0.0;
+if( codigo == 1)
+{
+    valor = 4.00;
+}else if(codigo == 2)
+{
+    valor = 4.50;
+} else if( codigo == 3)
+{
+    valor = 5.00;
+} else if (codigo == 4)
+{
+    valor = 2.00;
+} else if(codigo == 5)
+{
+    valor = 1.50;
+}
+else
+{
+    Console.WriteLine("Código inválido");
+}
+Console.WriteLine($"Total: R$ {quantidade * valor:F2}");*/
+
+//MÉDIA PONDERADA
+
+string[] notaAluno = Console.ReadLine()?.Split( ' ', StringSplitOptions.RemoveEmptyEntries) ?? Array.Empty<string>();
+double n1 = double.Parse(notaAluno[0]) * 2;
+double n2 = double.Parse(notaAluno[1]) * 3;
+double n3 = double.Parse(notaAluno[2]) * 4;
+double n4 = double.Parse(notaAluno[3]) * 1;
+
+double mediaFinal =  (n1 + n2 + n3 + n4) / 10;
+
+Console.WriteLine($"Media: {mediaFinal:F1}");
+if (mediaFinal >= 7.0)
+{
+    Console.WriteLine("Aluno Aprovado.");
+} else if(mediaFinal < 5.0)
+{
+    Console.WriteLine("Aluno Reprovado.");
+}else if(mediaFinal >= 5.0 && mediaFinal <= 6.9)
+{
+    Console.WriteLine("Aluno em Exame.");
+}
+double notaExame = double.Parse(Console.ReadLine()?? string.Empty);
+Console.WriteLine($"Nota do Exame: {notaExame:F1}");
+double mediaRecalc = (notaExame + mediaFinal) / 2;
+if(mediaRecalc >= 5.0)
+{
+    Console.WriteLine("Aluno aprovado.");
+    Console.WriteLine($"Media final: {mediaRecalc:F1}");
+}
+else
+{
+    Console.WriteLine("Aluno reprovado");
+    Console.WriteLine($"Media final: {mediaRecalc}");
+}
 
 
-   
-    
-    
 

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Exercicio_projGuiado")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d367ee22442c17f630ca0baf0fcdd78e3c167ae")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf2d09595540fcfcebaf72d234b7499aaaab82b1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Exercicio_projGuiado")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Exercicio_projGuiado")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
